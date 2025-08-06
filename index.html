@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Điện Nước Thành Trung</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header, footer { background-color: #007bff; color: white; text-align: center; padding: 20px; }
+    nav { background-color: #eee; text-align: center; padding: 10px; }
+    nav a { margin: 0 15px; text-decoration: none; color: #007bff; font-weight: bold; }
+    section { padding: 20px; }
+    .product-list { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
+    .product { border: 1px solid #ccc; padding: 10px; width: 200px; text-align: center; border-radius: 8px; box-shadow: 0 0 5px rgba(0,0,0,0.1); }
+    .product img { width: 100%; height: auto; }
+    form { display: flex; flex-direction: column; gap: 10px; max-width: 400px; margin: auto; }
+    input, textarea, button { padding: 10px; font-size: 16px; }
+    button { background-color: #007bff; color: white; border: none; cursor: pointer; animation: blink 1.5s infinite; }
+    .call-button { background-color: green; padding: 10px 15px; color: white; text-decoration: none; font-weight: bold; display: inline-block; margin-top: 10px; border-radius: 5px; animation: blink 1s infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+    h2 { text-align: center; }
+    #contact img { vertical-align: middle; margin-right: 5px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Điện Nước Thành Trung</h1>
+    <p>Địa chỉ: Thạch Hà, Hà Tĩnh</p>
+    <p>Chuyên sửa chữa & cung cấp thiết bị điện nước chất lượng</p>
+    <p>Tư vấn lắp đặt thiết bị điện dân dụng</p>
+    <img src="https://cdn.pixabay.com/photo/2017/02/02/15/15/plumber-2034646_1280.jpg" alt="Hình ảnh mô tả dịch vụ" style="width:100%;max-height:400px;object-fit:cover;margin-top:10px;">
+  </header>
+
+  <nav>
+    <a href="#products">Sản phẩm</a>
+    <a href="#order">Đặt hàng</a>
+    <a href="#contact">Liên hệ</a>
+  </nav>
+
+  <section id="products">
+    <h2>Sản phẩm nổi bật</h2>
+    <div class="product-list">
+      <div class="product">
+        <img src="https://cdn.pixabay.com/photo/2020/05/01/04/49/faucet-5114423_1280.jpg" alt="Vòi nước">
+        <h3>Vòi nước inox 304</h3>
+        <p>Giá: 120.000đ</p>
+        <p><strong>Mô tả:</strong> Chống rỉ sét, dễ lắp đặt</p>
+        <p><strong>Khuyến mãi:</strong> Mua 5 tặng 1</p>
+      </div>
+      <div class="product">
+        <img src="https://cdn.pixabay.com/photo/2014/01/14/18/36/bulb-245895_1280.jpg" alt="Bóng đèn">
+        <h3>Bóng đèn LED 12W</h3>
+        <p>Giá: 45.000đ</p>
+        <p><strong>Mô tả:</strong> Ánh sáng trắng, tiết kiệm điện</p>
+        <p><strong>Khuyến mãi:</strong> Giảm 10% khi mua từ 10 cái</p>
+      </div>
+      <div class="product">
+        <img src="https://cdn.pixabay.com/photo/2016/11/29/03/53/water-pipe-1867284_1280.jpg" alt="Ống nước PVC">
+        <h3>Ống nước PVC D21</h3>
+        <p>Giá: 30.000đ/m</p>
+        <p><strong>Mô tả:</strong> Nhẹ, bền, chịu áp lực cao</p>
+        <p><strong>Giá sỉ:</strong> 25.000đ/m (từ 100m)</p>
+      </div>
+      <div class="product">
+        <img src="https://cdn.pixabay.com/photo/2020/10/24/11/15/electric-wire-5681487_1280.jpg" alt="Dây điện">
+        <h3>Dây điện lõi đồng 2x1.5mm</h3>
+        <p>Giá: 12.000đ/m</p>
+        <p><strong>Mô tả:</strong> Chống cháy, phù hợp đi âm tường</p>
+        <p><strong>Giá sỉ:</strong> 10.000đ/m (từ 200m)</p>
+      </div>
+      <div class="product">
+        <img src="https://cdn.pixabay.com/photo/2017/02/02/15/15/plumber-2034646_1280.jpg" alt="Hình ảnh mô tả dịch vụ" style="width:100%;max-height:400px;object-fit:cover;margin-top:10px;">
+        
+        <h3>Ốc vít lắp đặt thiết bị điện</h3>
+        <p>Giá: 2.000đ/cái</p>
+        <p><strong>Mô tả:</strong> Thép mạ kẽm, đầu bắt vít 4 cạnh</p>
+        <p><strong>Khuyến mãi:</strong> Mua 50 cái tặng 5 cái</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="order">
+    <h2>Đặt hàng / Đặt lịch sửa chữa</h2>
+    <form id="orderForm">
+      <input type="text" placeholder="Họ tên" required>
+      <input type="tel" placeholder="Số điện thoại" required>
+      <input type="text" placeholder="Địa chỉ" required>
+      <textarea placeholder="Nội dung yêu cầu" rows="4"></textarea>
+      <button type="submit">Gửi yêu cầu</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Liên hệ</h2>
+    <p>
+      Gọi ngay:
+      <a href="tel:0389606776" class="call-button">📞 0389606776</a>
+    </p>
+    <p>
+      Số điện thoại khác:
+      <a href="tel:0899708755" class="call-button">📞 0899708755</a>
+    </p>
+    <p>
+      Zalo:
+      <a href="https://zalo.me/0389606776" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Icon_of_Zalo.svg" width="30" alt="Zalo Icon">
+        0389606776
+      </a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Điện Nước Thành Trung</p>
+  </footer>
+
+  <script>
+    document.getElementById('orderForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Cảm ơn bạn đã gửi yêu cầu! Chúng tôi sẽ liên hệ sớm.');
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>
